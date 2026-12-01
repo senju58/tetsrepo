@@ -49,6 +49,5 @@ function calculate() {
   formulaarea.textContent = `計算式: ${val1} ${symbol} ${val2}`;
   resultarea.textContent = `計算結果: ${result}`;
 
-  console.log(formulaarea);
-  console.log(resultarea);
+  
 }
