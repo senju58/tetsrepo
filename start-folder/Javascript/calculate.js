@@ -15,7 +15,7 @@ function calculate() {
   const operator = operatorSelect.value;
 
   if (isNaN(val1) || isNaN(val2)) {
-    formulaarea.textContent = "計算式:";
+    formulaarea.textContent = "計算式";
     resultarea.textContent = "両方の数値を入力してください";
     return;
   }
