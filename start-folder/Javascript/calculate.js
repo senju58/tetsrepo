@@ -35,7 +35,7 @@ function calculate() {
   } else if (operator === "division") {
     if (val2 === 0) {
       formulaarea.textContent = "計算式：";
-      resultarea.textContent = "0で割ることはできません。";
+      resultarea.textContent = "0で割る事はできません。";
       return;
     }
     result = val1 / val2;
@@ -48,6 +48,4 @@ function calculate() {
 
   formulaarea.textContent = `計算式: ${val1} ${symbol} ${val2}`;
   resultarea.textContent = `計算結果: ${result}`;
-
-  
 }
