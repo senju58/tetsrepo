@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>お問い合わせ</title>
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/calulate.css" />
   </head>
 
   <body>
@@ -14,29 +15,27 @@
         <ul class="nav-list">
           <li><a href="../index.html">ホーム</a></li>
           <li><a href="contact.html">お問い合わせ</a></li>
-          <li><a href="work.html">課題提出場所</a></li>
+          <li><a href="work.html">課題</a></li>
           <li><a href="calculate.html">電卓</a></li>
-          <li><a href="githubresearch.html">GitHub検索</a></li>
+          <li><a href="githubsearch.html">GitHub検索</a></li>
         </ul>
       </nav>
     </header>
+
     <main>
       <section class="contact-form">
-        <h2>GitHubユーザー情報を取得しよう</h2>
+        <h1>GitHubユーザー情報を取得しよう</h1>
 
-        <form action="#" method="POST">
-          <input
-            type="text"
-            id="name"
-            name="name"
-            placeholder="GitHubユーザー名を入力"
-            required
-          />
+        <input type="text" id="username" placeholder="GitHubユーザー名を入力" />
 
-          <button type="submit">検索</button>
-        </form>
+        <button id="searchBtn">検索</button>
+
+        <div id="result"></div>
+
+        <script src="../start-folder/JavaScript/githubresearch.js"></script>
       </section>
     </main>
+
     <footer>
       <p>&copy; 2025 私のポートフォリオ</p>
     </footer>
