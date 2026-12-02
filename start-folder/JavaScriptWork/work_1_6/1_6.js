@@ -25,7 +25,7 @@ function makeSandwich() {
 async function serveCustomer() {
   await Promise.all([makeCoffee(), makeSandwich()]);
 
-  console.log("すべてできたので配膳します！");
+  console.log("🍽️ スタッフ：すべてできたので配膳します！");
 }
 
 console.log("🥪 お客さんがコーヒーとサンドイッチを注文しました");
