@@ -6,7 +6,7 @@ const resultarea = document.getElementById("result");
 
 val1input.addEventListener("input", calculate);
 val2input.addEventListener("input", calculate);
-operatorSelect.addEventListener("change", calculate);
+operatorSelect.addEventListener("input", calculate);
 
 function calculate() {
   console.log("calculate実行");
@@ -15,8 +15,8 @@ function calculate() {
   const operator = operatorSelect.value;
 
   if (isNaN(val1) || isNaN(val2)) {
-    formulaarea.textContent = "計算式：";
-    resultarea.textContent = "両方の数値を入力してください：";
+    formulaarea.textContent = "計算式:";
+    resultarea.textContent = "両方の数値を入力してください";
     return;
   }
 
@@ -34,14 +34,14 @@ function calculate() {
     symbol = "×";
   } else if (operator === "division") {
     if (val2 === 0) {
-      formulaarea.textContent = "計算式：";
+      formulaarea.textContent = "計算式:";
       resultarea.textContent = "0で割る事はできません。";
       return;
     }
     result = val1 / val2;
     symbol = "÷";
   } else {
-    formulaarea.textContent = "計算式：";
+    formulaarea.textContent = "計算式:";
     resultarea.textContent = "演算子が正しくありません。";
     return;
   }
